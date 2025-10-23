@@ -13,7 +13,7 @@ This tournament is a **Tier 2 VRS-Ranked Event**. While it does not feature dire
   * **Online Open Qualifier:** November 10 - 11, 2025
   * **LAN Finals (Group Stage & Playoffs):** November 24 - 26, 2025
 * **LAN Location:** Tbilisi, Georgia
-* **Prize Pool:** $10,000 USD
+* **Prize Pool:** $20,000 USD
 
 ### **3. Registration & Eligibility**
 
@@ -158,10 +158,11 @@ The higher seed (determined by VRS) chooses to be Team A or Team B.
 
 ### **8. Prize Distribution**
 
-  The total prize pool of $10,000 USD will be distributed as follows:
-* **1st Place:** $6,000
-* **2nd Place:** $2,500
-* **3rd-4th Place:** $750 each
+  The total prize pool of $20,000 USD will be distributed as follows:
+* **1st Place:** $8,000
+* **2nd Place:** $4,000
+* **3rd-4th Place:** $2,000 each
+* **5th-8th Place:** $1,000 each
 
   Prizes will be paid via bank transfer or, upon team's request, other ways within 90 days of the event's conclusion, subject to the submission of any required invoices or tax documentation. The prize money will be sent to the team's designated representative. All tax obligations are the responsibility of the recipients.
 
