@@ -40,7 +40,6 @@ This tournament is a **Tier 2 VRS-Ranked Event**. While it does not feature dire
   * Commonly known in-game nickname
   * SteamID
 * Rosters are locked at the moment of registration.
-* Team is allowed to change 
 * In case of a verifiable emergency, the Tournament may, at its sole discretion, allow a roster change.
 
 #### **3.4. Substitutions**
@@ -63,8 +62,8 @@ This tournament is a **Tier 2 VRS-Ranked Event**. While it does not feature dire
 * **Format:** 64-team Double-Elimination bracket.
 * **Registration opens:** November 3rd, 11:00am CET
 * **Match Format:**
-  * All matches are Best-of-1 (Bo1).
-  * Qualification matches (Upper Bracket Ro16 and Lower Bracket Ro16) are Best-of-3 (Bo3).
+  * All matches in Upper Bracket, except Upper Bracket Ro16, are Best-of-1 (Bo1).
+  * Qualification and Elimination matches (Upper Bracket Ro16 and Lower Bracket) are Best-of-3 (Bo3).
 * **Advancement:** The top 16 teams from the qualifier advance to the LAN Main Group Stage.
 * **Seeding:** The latest VRS Ranking released by Valve will be used for initial seeding purposes.
   * **X2ONE Masters 1**: November 3rd, 2025
